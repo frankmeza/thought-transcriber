@@ -1,0 +1,32 @@
+# Environment variables
+.env
+.env.local
+
+# Go
+backend/bin/
+backend/uploads/
+backend/*.exe
+backend/*.dll
+backend/*.so
+backend/*.dylib
+backend/*.test
+backend/*.out
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
